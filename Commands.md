@@ -13,6 +13,10 @@
 * **tasks**<br>Displays the task list with statistics (if enabled)
 * **tr [start/stop]**<br>Enables transient mode with the pulsewidth (parameter: pw) and delay between the pulses (parameter: pwd)
 * **tterm**<br>Enables the teslaterm mode (No user command)
-* **tune_p**<br>Starts the autotuning of the primary. WARNING: not for use with high bus voltage!!!!
-* **tune_s**<br>Starts the autotuning of the secondary. WARNING: not for use with high bus voltage!!!! The primary capacitor needs to be shortened. 
+* **tune prim**<br>Starts the autotuning of the primary. WARNING: not for use with high bus voltage!!!!
 * **alarms [get/roll/reset]**<br>get prints the last 50 alarms<br>reset clears the alarm list<br>roll prints new alarms directly to the console (q for quit)
+* **fuse_reset**<br>Resets the i2t integrator
+* **signals**<br>Displays IO debugging information (q for quit)
+* **synthmon**<br>Displays the active notes/channels of the synthesizer (q for quit)
+* **calib**<br>Starts the driver voltage calibration wizard
+* **con [info/numcon/min]**<br>Displays various connection informations

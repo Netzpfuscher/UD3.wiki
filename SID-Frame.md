@@ -1,6 +1,6 @@
 **Version 1:**<br>
 Frame start: 0xFF 0xFF 0xFF 0xFF<br>
-followed by 25 register bytes
+followed by 30 register bytes
 | Byte | Register |
 |------|-----------|
 |0|SID_FREQLO1|
@@ -28,3 +28,8 @@ followed by 25 register bytes
 |22|SID_FCHI|
 |23|SID_Res_Filt|
 |24|SID_Mode_Vol|
+|25|Timecode [ms] (MSB)|
+|26|Timecode [ms]|
+|27|Timecode [ms]|
+|28|Timecode [ms] (LSB)|
+|29|End (fixed 0x00)|

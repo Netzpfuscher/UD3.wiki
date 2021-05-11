@@ -11,10 +11,6 @@ Configure your serial connection. The default baudrate is 460800. It is sufficie
 If you want to connect to Teslaterm or UD3-Node you need to enable MIN:  
 `set min_enable 1`
 
-If you have a AC-coupled serial line and want manchester encoding (Warning manchester encoding needs a high
-frequency carrier 8x the baudrate):  
-`set linecode 1`
-
 You need to have a feedback transformer which results in round about 1,5A at absolute peak current.
 Setup your feedback current transformer (CT1) example: 1:1000  
 `set ct1_ratio 1000`

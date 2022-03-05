@@ -3,9 +3,7 @@ The number of samples averaged together per frequency step in auto tune mode.
 <br>Default = 1
 ***
 **baudrate**<br>
-The serial communication baud rate.  Be sure to configure your terminal software (Putty, Teslaterm, etc) to use this same value when connecting via the serial connector.<br>
-&#x274c;TODO: This doesn't appear to affect the USB connection, right?  It doesn't seem to matter if the USB COM port is configured to a different baud rate in Device Manager.
-<br>Default = 460800
+The serial communication baud rate.  Be sure to configure your terminal software (Putty, Teslaterm, etc) to use this same value when connecting via the serial connector.<br>Default = 460800
 ***
 **boff**<br>
 Burst mode offtime in [ms].  This is the amount of time to keep the interrupter off before starting the next burst.

@@ -9,7 +9,7 @@
 
 * I used JLCPCB to manufacture the PCB's.  Cost was $2 + $20 shipping for 5 boards.  They turned out great.
 
-* With the current chip shortage it can be difficult to find some of the components.  In general there should be no problem substituting components or equal or better specs.  Several alternate components are listed in the BOM that will work.
+* With the current chip shortage it can be difficult to find some of the components.  In general there should be no problem substituting components of equal or better specs.  Several alternate components are listed in the BOM that will work.
 
 * One component to be careful with are the 4 diodes on the CT input circuit (D8, D9, D10, D11). These are used to rectify the CT pulses and must be of the ultra fast recovery type.  Using standard recovery diodes will result in assymetric waveforms and inconsistent pulses.
 

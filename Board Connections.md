@@ -45,7 +45,8 @@
    * Relay 2 is the charge end relay.  This is energized when the precharge completes and is designed to bypass inrush resistors.  For more details, see the ps_scheme and charge_delay parameters.
    * Relay 3 is available for whatever you want.  This is controlled by the `relay` command.
    * Relay 4 is available for whatever you want.  This is controlled by the `relay` command.<br>
-<br>
+   <br>
+
 * **Safe Jumper** Short these two pins to enable safe mode.  In safe mode the EEPROM will NOT be read during startup.  Use this to allow the bootup if an invalid configuration was saved to the EEPROM (like if MIN is enabled on a VT100 terminal and you need to disable it).  Safe mode is indicated by flashing the 4 LED's in a unique bouncing pattern during boot.  Normally the jumper should just be connected to 1 pin only.
 
 * **PRG** Connection for a PSoC KitProg programmer board such as comes with the CY8CKIT-059 prototyping kit.  This is used to program/debug the firmware on the UD3 usually via the free PSoC Programmer or PSoC Creator software.

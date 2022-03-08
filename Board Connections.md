@@ -14,12 +14,13 @@
 * **Bus Voltage** These are the lower two pins of the unlabeled VSNS connector at the bottom of the left side.  This is an optional connection to the DC bus that feeds the bridge.  It is currently only used to implement precharge (inrush) functionality.  See the ps_scheme parameter for more details.  This connection requires two external series resistors (one for each pin).  The resistors need to sized to provide 100 kOhms for every 100V of bus voltage.  If your bus has 800V max on it, then these resistors should be 800 kOhms each.
 
 * **Battery Voltage** These are the two pins above the Bus Voltage connection on the unlabeled VSNS connector at the bottom of the left side.  This is an optional connection and is only used to display the battery voltage for the 'status' command.  Like the bus voltage inputs, both of these pins need to be connected to external resistors, sized to provide 100 kOhms for every 100V.
-<br>&#x274c;TODO: Jens - can the "Battery Voltage" pins be connected to mains?
+
+This was originally intended for use by a Tesla gun to monitor the battery voltage, but if you add an external rectifier you could measure AC mains here.  Do not connect AC directly to this connector though - positive voltage only is expected here.
 <br>&#x274c;TODO: Jens - it appears these two connections are mislabeled on the image above.  Note that Vbus is the TOP 2 pins, but the graphic above labels Vbus on the bottom 2 pins.
 
 * **IBUS** This is an optional connection to monitor the DC bus current.  If this connection is not provided the UD3 will not be able to limit the bus current.  This is designed to be connected to a closed loop hall-effect current sensor similar to a LEM LF 306-S.  The input (output of the sensor) expects 0 to 5V.  +- 12V is provided on the connector.  There is a 50 ohm burden resistor on board to handle most applications.  This sensor requires the DC bus to pass through it and will affect the layout of your bridge.  You need to ensure the wire is oriented correctly as it passes through the LEM.  If you get it backward, the UDB3 will always see a negative current and map it to 0.  For voltage-mode sensors (similar to ACS758) remove R48 on the back of the UD3.  See the ct2_type parameter for more details.
 
-* **LED's** These optional connections are for external LED pabnel indicators to indicate Serial Data, Overcurrent, Fault, and Interrupter. There are 470 ohm resistors in series with the LED outputs so external resistors are not required.  All LED outputs are 5V.
+* **LED's** These optional connections are for external LED panel indicators to indicate Serial Data, Overcurrent, Fault, and Interrupter status. There are 470 ohm resistors in series with the LED outputs so external resistors are not required.  All LED outputs are 5V.
 
 * **Serial** This is the primary interface to external controllers and supports RS232 or RS485.  This can be connected to a USB FTDI board, a custom serial interface, or the Fibernet add-on board.  For low power testing a wired connection is fine, but for full power use a fiber connection is recommended.  The TX_Enable and RX_Enable pins are not currently used.
 

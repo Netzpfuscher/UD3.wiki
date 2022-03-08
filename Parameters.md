@@ -252,6 +252,8 @@ QCW pulse repeat time in [ms].  This is the time to wait before the next qcw pul
 ***
 **r_bus**<br>
 The value of the external resistors in [kOhms] connected to the "Bus voltage + and -" pins (bottom of left side of UD3 PCB).  You need 100k on each pin for every 100 volts of input.  If your bus has a max of 800v then you need an 800k resistor on the "-" pin and an 800k resistor on the "+" pin, and you must set this parameter to 800.
+
+Currently this parameter is used for both the bus voltage AND the battery voltage, so all 4 pins must use the same value resistors.
 <br>Default = 500
 ***
 **start_cycles**<br>

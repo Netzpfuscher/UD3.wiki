@@ -3,6 +3,7 @@
 * Connect to the CLI (command line interpreter) via the USB or Serial connector.  You will need to run a terminal emulator on your computer like Putty or Teslaterm to talk to the UD3.  At this point you should be able to use the CLI.  For example, enter the `get` command to obtain a list of the current parameters.
 
 * When connecting to the UD3 through a normal VT100 terminal (not Teslaterm) you will need to disable the watchdog timer.  A normal VT100 terminal doesn't know to send the keep-alive messages and the UD3 watchdog timer will cause a fault state.  To disable the watchdog:
+
   1. `set watchdog 0` (to disable watchdog)
   2. `kill reset` (to clear all faults)<br/><br/>
 
@@ -14,6 +15,7 @@
 ![gdt waveform](images/gdtWaveform.png)
 
 * To enable the gate drive outputs for scoping:
+
   1. Make sure the fault light is off.  You can use `alarms get` to see what is causing the fault.  Common causes are watchdog and undervoltage (is 24V applied to DCIN?).  Once the problem has been corrected, clear the fault state with `kill reset`.
   2. `set pw 30` (for 30us ontime) 
   3. `tr start`  (start transient (DRSSTC) mode)<br/><br/>

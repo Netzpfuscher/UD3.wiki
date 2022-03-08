@@ -1,3 +1,6 @@
+![pcb](images/PCB.png)
+The UD3 and the 4 break-away gate drive PCBs
+
 ## Useful links
 * [Altium project for UD3B](https://github.com/Netzpfuscher/UD3_PCB)
 * [Schematic](files/ud3bSchematic.pdf)

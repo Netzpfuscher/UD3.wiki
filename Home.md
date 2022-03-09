@@ -1,11 +1,46 @@
-Getting started
-===============
+![ud3](images/ud3.jpg)
 
-After flashing connect to the USB-Port and connect to the virtual serial port with a VT100 
-terminal like putty.
+The UD3 is a Tesla coil driver board for controlling a DRSSTC or QCW. The interrupter is embedded in the UD3 (Classic Mode / MIDI / SID(C64) / QCW Ramp / QCW MIDI / QCW SID).  The UD3 was originally developed by Steve Ward.
 
-Step 1:
--------
+## Features
+* Embedded interrupter with MIDI and SID audio modulation
+* Primary resonator fres measurement (frequency sweep)
+* Primary peak current measurement over feedback CT
+* Pulse skipping
+* Alarm/Event system for fault tracing
+* System fault interlocks for undervoltage/temperature/watchdog
+* Bus current measurement (current or voltage mode CT)
+* Controls up to 4 relays to handle inrush current and other things
+* Can control an external light display for showing selected parameters
+* It runs FreeRTOS, making it easy to add new functionality
+* Commandline over serial interface
+* Multi user commandline over MIN-Protocol
+* Dual voltage measurement (differential)
+* Support for Teslaterm and UD3-node
+* Telemetry over serial
+* UART with support for manchester encoding/decoding for AC coupled connections
+* Bootloader with serial/usb support (firmware update with Teslaterm)
+
+## Useful links
+* [Altium project for UD3B](https://github.com/Netzpfuscher/UD3_PCB)
+* [Schematic](files/ud3bSchematic.pdf)
+* [BOM](files/ud3bBOM.xlsx)
+* [Gerber files](files/ud3bGerbers.zip)
+* [Teslaterm](https://github.com/Netzpfuscher/Teslaterm) (Enhanced terminal emulator for interfacing with the UD3)
+* [Fibernet](https://github.com/TMaxElectronics/UD3_Fibernet) (Add-on board for an optical fiber interface)
+* [Fibernet firmware](https://github.com/TMaxElectronics/UD3-Fibernet-Firmware)
+
+## Getting started
+1. See [Build Notes](Build%20Notes.md) for tips on building the UD3.
+2. [Flash](Flashing.md) the firmware
+3. See the [Testing](testing.md) page for some things to check to verify operation.
+4. [Connect](BoardConnections.md) the UD3 to your coil
+5. See the reference pages for a list of available [commands](Commands.md) and [parameters](Parameters.md).
+6. Make sparks (the good kind)
+
+## For the Impatient
+After flashing connect to the USB-Port and connect to the virtual serial port with a VT100 terminal like putty.
+
 Configure your serial connection. The default baudrate is 460800. It is sufficient.
 
 If you want to connect to Teslaterm or UD3-Node you need to enable MIN:  

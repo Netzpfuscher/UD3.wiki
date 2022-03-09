@@ -31,7 +31,7 @@ The UD3 is a Tesla coil driver board for controlling a DRSSTC or QCW. The interr
 * [Fibernet firmware](https://github.com/TMaxElectronics/UD3-Fibernet-Firmware)
 
 ## Getting started
-1. See [Build Notes](Build%20Notes.md) for tips on building the UD3.
+1. See [Build Notes](BuildNotes.md) for tips on building the UD3.
 2. [Flash](Flashing.md) the firmware
 3. See the [Testing](testing.md) page for some things to check to verify operation.
 4. [Connect](BoardConnections.md) the UD3 to your coil

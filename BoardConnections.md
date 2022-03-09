@@ -1,3 +1,5 @@
+# Board Connections
+
 ![Pinout](images/connections.png)
 
 * **Power (DCIN)** 24V DC from power supply.  Max input is 30VDC.  The UD3 is programmed to disable the gate drive at ~22V.  When driving heavy loads, the UD3 may consume up to 2A at 24V.

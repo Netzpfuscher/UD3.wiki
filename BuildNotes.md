@@ -1,12 +1,6 @@
 ![pcb](images/PCB.png)
 The UD3 and the 4 break-away gate drive PCBs
 
-## Useful links
-* [Altium project for UD3B](https://github.com/Netzpfuscher/UD3_PCB)
-* [Schematic](files/ud3bSchematic.pdf)
-* [BOM](files/ud3bBOM.xlsx)
-* [Gerber files](files/ud3bGerbers.zip)
-
 ## Notes
 * There are 4 small gate drive boards attached to the main UD3 PCB with break-away tabs in the gerber files.  These are not part of the UD3B and are not needed for its operation.  Either edit them out of the board files or cut them off after receiving the PCB.
 

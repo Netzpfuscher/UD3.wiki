@@ -1,7 +1,7 @@
 ## Initial Testing
 1. When first powering up the UD3 it is a good idea to use a current limiting power supply to limit the current to approx 100mA at 24V DC to the DCIN connector.  The UD3 pulls 28mA at 24V at idle.  None of the components should get warm.
 
-2. Connect your computer to the UD3 via the USB connector.  There is no need to apply 24V to DCIN at this time - the UD3 will run fine on 5V from the USB connection.  You will need to run a terminal emulator on your computer like Putty or Teslaterm on your computer.  For Putty, click the "Serial" connection type and enter the correct COM port for the connected UD3.  You can find this on Windows by looking in the "Ports (COM & LPT)" category in Device Manager.  The baud rate is irrelevant with a USB connection so go ahead and click "Open".<br>
+2. Connect your computer to the UD3 via the USB connector.  There is no need to apply 24V to DCIN at this time - the UD3 will run fine on 5V from the USB connection.  You will need to run a terminal emulator on your computer like Putty or Teslaterm.  For Putty, click the "Serial" connection type and enter the correct COM port for the connected UD3.  You can find this on Windows by looking in the "Ports (COM & LPT)" category in Device Manager.  The baud rate is irrelevant with a USB connection so go ahead and click "Open".<br>
    <img src="images/putty.png" width="50%">
 
    When you connect successfully you will be presented with the UD3 CLI screen:

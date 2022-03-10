@@ -1,6 +1,6 @@
 ![ud3](images/ud3.jpg)
 
-The UD3 is a Tesla coil driver board for controlling a DRSSTC or QCW. The interrupter is embedded in the UD3 (Classic Mode / MIDI / SID(C64) / QCW Ramp / QCW MIDI / QCW SID).  The UD3 was originally developed by Steve Ward.
+The UD3 is a Tesla coil driver board for controlling a DRSSTC or QCW. The interrupter is embedded in the UD3 (Classic Mode / MIDI / SID(C64) / QCW Ramp).  The UD3 was originally developed by Steve Ward.
 
 ## Features
 * Embedded interrupter with MIDI and SID audio modulation
@@ -18,7 +18,6 @@ The UD3 is a Tesla coil driver board for controlling a DRSSTC or QCW. The interr
 * Dual voltage measurement (differential)
 * Support for Teslaterm and UD3-node
 * Telemetry over serial
-* UART with support for manchester encoding/decoding for AC coupled connections
 * Bootloader with serial/usb support (firmware update with Teslaterm)
 
 ## Useful links

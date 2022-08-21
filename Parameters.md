@@ -34,12 +34,12 @@ CT2 (bus) burden resistance in [ohms] of the DC current transformer.  Only used 
 ***
 **ct2_current**<br>
 CT2 (bus) current in [amps] @ ct_voltage.  Only used if ct2_type = 1 (voltage mode).  The equation used to determine the current is:<br>
-`I = measured voltage on IBUS pin * ct2_current / (ct2_voltage - ct2_offset).`
+`I = ([measured voltage on IBUS pin] - ct2_offset) * ct2_current / (ct2_voltage - ct2_offset).`
 <br>Default = 0
 ***
 **ct2_offset**<br>
 CT2 (bus) offset voltage in [volts].  Only used if ct2_type = 1 (voltage mode).  The equation used to determine the current is:<br>
-`I = measured voltage on IBUS pin * ct2_current / (ct2_voltage - ct2_offset).`
+`I = ([measured voltage on IBUS pin] - ct2_offset) * ct2_current / (ct2_voltage - ct2_offset).`
 <br>Default = 0
 ***
 **ct2_ratio**<br>
@@ -57,7 +57,7 @@ Note that both these sensors require the DC bus to be passed through the center 
 ***
 **ct2_voltage**<br>
 CT2 (bus) voltage in [volts] @ ct_current.  Only used if ct2_type = 1 (voltage).  The equation used to determine the current is:<br>
-`I = measured voltage on IBUS pin * ct2_current / (ct2_voltage - ct2_offset).`
+`I = ([measured voltage on IBUS pin] - ct2_offset) * ct2_current / (ct2_voltage - ct2_offset).`
 <br>Default = 4.0
 ***
 **ct3_burden**<br>

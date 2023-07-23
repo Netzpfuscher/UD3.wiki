@@ -25,7 +25,7 @@ The UD3 is a Tesla coil driver board for controlling a DRSSTC or QCW. The interr
 * [Schematic](files/ud3bSchematic.pdf)
 * [BOM](files/ud3bBOM.xlsx)
 * [Gerber files](files/ud3bGerbers.zip)
-* [Teslaterm](https://github.com/Netzpfuscher/Teslaterm) (Enhanced terminal emulator for interfacing with the UD3)
+* [Teslaterm](https://github.com/malte0811/Teslaterm) (Enhanced terminal emulator for interfacing with the UD3)
 * [Fibernet](https://github.com/TMaxElectronics/UD3_Fibernet) (Add-on board for an optical fiber interface)
 * [Fibernet firmware](https://github.com/TMaxElectronics/UD3-Fibernet-Firmware)
 

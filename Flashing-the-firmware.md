@@ -1,7 +1,6 @@
-## Requirements:
-1. The firmware binary files
+## Firmware binary files
 * UD3_QFN.cyacd (68-pin QFN package of the PSoC chip as used in the PSoC development kit)
-* UD3_TQFP.cyacd (100-pin TQFP PSoC chip).  
+* UD3_TQFP.cyacd (100-pin TQFP PSoC chip)  
 
 Pre-built firmware binaries can be obtained [here](https://github.com/Netzpfuscher/UD3/releases).
 

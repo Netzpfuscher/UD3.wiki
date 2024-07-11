@@ -20,6 +20,10 @@ The UD3 is a Tesla coil driver board for controlling a DRSSTC or QCW. The interr
 * Telemetry over serial
 * Bootloader with serial/usb support (firmware update with Teslaterm)
 
+## Support
+Join the UD3 community Discord server for support and collaboration.
+[Discord](https://discord.gg/ZKQQA6aHqx)
+
 ## Useful links
 * [Altium project for UD3B](https://github.com/Netzpfuscher/UD3_PCB)
 * [Schematic](files/ud3bSchematic.pdf)
@@ -37,7 +41,10 @@ The UD3 is a Tesla coil driver board for controlling a DRSSTC or QCW. The interr
 5. See the reference pages for a list of available [commands](Commands) and [parameters](Parameters).
 6. Make sparks (the good kind)
 
-## For the Impatient
+## Pinout for the Impatient
+![Pinout](https://github.com/Netzpfuscher/UD3/blob/master/wiki/connections.png)
+
+## Commands for the Impatient
 After flashing connect to the USB-Port and connect to the virtual serial port with a VT100 terminal like putty.
 
 Configure your serial connection. The default baudrate is 460800. It is sufficient.
@@ -90,3 +97,13 @@ transient mode:
 `set pw 30` (for 30us ontime)  
 `set pwd 2000` (for 2000us period)  
 `tr stop` (to disable transient mode)  
+
+## Acknowledgements
+This is the firmware for the UD3 Teslacoil driver. It is originally developed by Steve Ward.
+
+Many thanks to all of the open source software libraries used in UD3!
+
+* [MIN-Protocol](https://github.com/min-protocol/min)
+* [VMS Synthesizer](https://github.com/TMaxElectronics/MidiStick_Firmware)
+* [TTerm](https://github.com/TMaxElectronics/TTerm)
+* [FreeRTOS](https://www.freertos.org/)

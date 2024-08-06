@@ -10,6 +10,12 @@ TT_CHART_TEXT: 0x08<br>
 TT_CHART_TEXT_CENTER: 0x09<br>
 TT_STATUS: 0x0A<br>
 TT_CONFIG_GET: 0x0B<br>
+TT_EVENT: 0x0C<br>
+TT_GAUGE32: 0x0D<br>
+TT_GAUGE_CONF32: 0x0E<br>
+TT_FEATURE_GET: 0x0F<br>
+TT_CHART32: 0x10<br>
+TT_CHART32_CONF: 0x11<br>
 <br>
 **Units:**<br>
 TT_UNIT_NONE: 0x00<br>
@@ -18,6 +24,10 @@ TT_UNIT_A: 0x02<br>
 TT_UNIT_W: 0x03<br>
 TT_UNIT_Hz: 0x04<br>
 TT_UNIT_C: 0x05<br>
+TT_UNIT_kW: 0x06<br>
+TT_UNIT_RPM: 0x07<br>
+TT_UNIT_PERCENT: 0x08<br>
+TT_UNIT_mV: 0x09<br>
 <br>
 
 **Gauge/Chart:**<br>

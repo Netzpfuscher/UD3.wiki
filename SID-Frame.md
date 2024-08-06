@@ -1,6 +1,10 @@
-**Version 1:**<br>
-Frame start: 0xFF 0xFF 0xFF 0xFF<br>
-followed by 30 register bytes
+**Version 2:**<br>
+The only way to send SID data to the UD3 is over MIN protocol now. The option to send SID data over standard serial is removed.<br>
+The data needs to be in a MIN_ID_SID frame with the frame ID 21.<br>
+<br>
+The first payload byte is the number of SID frames in a single MIN frame. The maximum number of SID frames in a MIN frame is 8 (Max payload of a MIN frame is 255 byte).<br>
+
+followed by n*29 register bytes
 | Byte | Register |
 |------|-----------|
 |0|SID_FREQLO1|
@@ -32,4 +36,3 @@ followed by 30 register bytes
 |26|Timecode [ms]|
 |27|Timecode [ms]|
 |28|Timecode [ms] (LSB)|
-|29|End (fixed 0x00)|

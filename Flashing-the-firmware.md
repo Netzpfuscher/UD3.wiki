@@ -14,12 +14,13 @@ Pre-built firmware binaries can be obtained [here](https://github.com/Netzpfusch
 
 2. A programmer board similar to the one included in the [CY8CKIT-059](https://www.infineon.com/cms/en/product/evaluation-boards/cy8ckit-059/) development kit.
 
-## TeslaTerm
+## TeslaTerm with FiberNet
 Firmware updates can be provided to the UD3 through Teslaterm using the same connection used for normal operations. This avoids having to pull the UD3 from the coil for every update, making firmware updates "in the field" feasible.
 
 1. Teslaterm 3.1.0 and below does not support bootloading on Fibernet connections.
-2. Connect to the UD3 and drag&drop the cyacd file from the UD3 build in UD3_???.cydsn/CortexM3/ARM_GCC_541/Release into Teslaterm.
-3. Teslaterm will program the UD3 and reconnect after the update.
+2. SD card with FAT format in the FiberNet is required. FTPError 550 Can't write file is a sign of non-working SD card.
+3. Connect to the UD3 and drag&drop the cyacd file from the UD3 build in UD3_???.cydsn/CortexM3/ARM_GCC_541/Release into Teslaterm.
+4. Teslaterm will program the UD3 and reconnect after the update.
 
 ## FiberNet
 FiberNet can be used to update firmware, in two ways
